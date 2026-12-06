@@ -1,5 +1,7 @@
 # Metro 2033 Redux — Tradução PT-BR
 
+![Metro-2033-Redux-PTBR](assets/metro-2033-redux_traducaoptbr.jpg)
+
 Projeto comunitário e não oficial de tradução de **Metro 2033 Redux** para português brasileiro (PT-BR).
 
 O objetivo é produzir uma tradução consistente, preservar a estrutura original dos arquivos de localização e disponibilizar um pacote adicional de instalação que possa ser validado no jogo sem modificar os arquivos originais de forma irreversível.
