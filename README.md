@@ -12,14 +12,14 @@ O objetivo é produzir uma tradução consistente, preservar a estrutura origina
 
 | Indicador | Estado |
 |---|---:|
-| Lote atual | **180** |
+| Lotes traduzidos e revisados | **664** |
 | Tamanho configurado por lote | **20 posições** |
-| Posições distribuídas em lotes até o lote atual | **3.600** |
+| Posições abrangidas pelos lotes revisados | **13.280** |
 | Registros na base original de localização | **23.947** |
 | Intervalo de geração dos lotes | **10 minutos** |
 | Situação do fluxo de tradução | Sem falhas reportadas desde a adoção de lotes de 20 posições |
 
-O cálculo de 3.600 corresponde a **180 lotes × 20 posições**. Ele representa o volume organizado/encaminhado pelo fluxo até o lote atual; não deve ser interpretado automaticamente como 3.600 traduções já revisadas, aprovadas ou consolidadas no arquivo final.
+O total de **13.280 posições** corresponde a **664 lotes × 20 posições**. Conforme o estado atual do projeto, esses 664 lotes já foram traduzidos e revisados. A quantidade de entradas efetivamente alteradas no arquivo final pode variar devido a registros vazios, conteúdos excluídos da tradução e itens que devem permanecer iguais ao original.
 
 A base original contém 23.947 registros. Há entradas vazias, créditos e outros conteúdos que exigem tratamento específico. A quantidade efetivamente traduzível e o percentual final de conclusão serão consolidados conforme as regras de filtragem, revisão e aprovação forem aplicadas.
 
@@ -138,5 +138,5 @@ O repositório documenta o processo de localização e as ferramentas/artefatos 
 
 **Projeto:** Metro 2033 Redux — PT-BR  
 **Responsável:** TI0CL  
-**Progresso registrado:** lote 180, com 20 posições por lote  
-**Última atualização deste README:** 5 de dezembro de 2026
+**Progresso registrado:** 664 lotes traduzidos e revisados, com 20 posições por lote  
+**Última atualização deste README:** 9 de dezembro de 2026
