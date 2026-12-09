@@ -1,4 +1,5 @@
-# Metro 2033 Redux — Tradução PT-BR
+<div align="center">
+  # 🇧🇷 Metro 2033 Redux — Tradução PT-BR
 
 ![Metro-2033-Redux-PTBR](assets/metro-2033-redux_traducaoptbr.jpg)
 
@@ -7,6 +8,8 @@
 ![Status](https://img.shields.io/badge/status-em%20desenvolvimento-yellow)
 ![Idioma](https://img.shields.io/badge/idioma-Portugu%C3%AAs%20Brasileiro-28a745)
 ![Jogo](https://img.shields.io/badge/jogo-Metro%202033%20Redux-1686c0)
+
+</div>
 
 O objetivo é produzir uma tradução consistente, preservar a estrutura original dos arquivos de localização e disponibilizar um pacote adicional de instalação que possa ser validado no jogo sem modificar os arquivos originais de forma irreversível.
 
@@ -20,16 +23,16 @@ O objetivo é produzir uma tradução consistente, preservar a estrutura origina
 |---|---:|---|
 | Meta preliminar da sequência | **1.001 lotes** | 20.018 registros elegíveis ÷ 20 posições, arredondado para cima |
 | Lote mais recente alcançado | **664** | Lote traduzido e revisado |
-| Progresso da sequência | **66,3%** | 664/1.001 lotes |
-| Lotes restantes (estimativa) | **337** | 1.001 − 664 |
+| Progresso da sequência | **66,3%** | 664/1.197 lotes |
+| Lotes restantes (estimativa) | **533** | 1.197 − 664 |
 | Percentual restante | **33,7%** | Sobre a meta preliminar |
-| Percentual de revisão | **66,3%** | 664/1.001 lotes revisados |
+| Percentual de revisão | **66,3%** | 664/1.197 lotes revisados |
 
-**Tradução:** `████████████████████░░░░░░░░░░` **66,3%** — 664 de 1.001 lotes
+**Tradução:** `███████████████████░░░░░░░░░░░` **66,3%** — 664 de 1.197 lotes
 
-**Revisão:** `████████████████████░░░░░░░░░░` **66,3%** — 664 de 1.001 lotes revisados
+**Revisão:** `███████████████████░░░░░░░░░░░` **66,3%** — 664 de 1.197 lotes revisados
 
-O projeto já concluiu a tradução e a revisão de **664 lotes**, totalizando **13.280 posições** (664 × 20). A estimativa atual considera **20.018 registros elegíveis** identificados na auditoria operacional, distribuídos em lotes de 20 posições, resultando em uma sequência preliminar de **1.001 lotes**.
+O projeto já concluiu a tradução e a revisão de **664 lotes**, totalizando **13.280 posições** (664 × 20). A estimativa atual considera **20.018 registros elegíveis** identificados na auditoria operacional, distribuídos em lotes de 20 posições, resultando em uma sequência preliminar de **1.197 lotes**.
 
 > **Observação:** a meta de 1.001 lotes e os percentuais são uma estimativa operacional, não um total final homologado. A base original possui 23.947 registros, incluindo entradas vazias e créditos. Como a política de exclusões ainda está em revisão, o escopo elegível e a meta poderão ser ajustados após a consolidação dessa análise.
 
@@ -150,5 +153,5 @@ O repositório documenta o processo de localização e as ferramentas/artefatos 
 
 **Projeto:** Metro 2033 Redux — PT-BR  
 **Responsável:** TI0CL  
-**Progresso registrado:** 664 de 1.001 lotes estimados — 66,3% traduzidos e revisados  
+**Progresso registrado:** 664 de 1.197 lotes estimados — 66,3% traduzidos e revisados  
 **Última atualização deste README:** 9 de dezembro de 2026
