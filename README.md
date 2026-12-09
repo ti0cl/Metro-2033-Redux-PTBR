@@ -2,26 +2,36 @@
 
 ![Metro-2033-Redux-PTBR](assets/metro-2033-redux_traducaoptbr.jpg)
 
-Projeto comunitário e não oficial de tradução de **Metro 2033 Redux** para português brasileiro (PT-BR).
+**Projeto independente, sem fins lucrativos, de tradução para português brasileiro.**
+
+![Status](https://img.shields.io/badge/status-em%20desenvolvimento-yellow)
+![Idioma](https://img.shields.io/badge/idioma-Portugu%C3%AAs%20Brasileiro-28a745)
+![Jogo](https://img.shields.io/badge/jogo-Metro%202033%20Redux-1686c0)
 
 O objetivo é produzir uma tradução consistente, preservar a estrutura original dos arquivos de localização e disponibilizar um pacote adicional de instalação que possa ser validado no jogo sem modificar os arquivos originais de forma irreversível.
 
 > **Status:** em desenvolvimento. A tradução está sendo produzida em lotes, com auditoria dos checkpoints e testes progressivos no jogo.
 
-## Progresso atual
+## 📊 Andamento da produção
 
-| Indicador | Estado |
-|---|---:|
-| Lotes traduzidos e revisados | **664** |
-| Tamanho configurado por lote | **20 posições** |
-| Posições abrangidas pelos lotes revisados | **13.280** |
-| Registros na base original de localização | **23.947** |
-| Intervalo de geração dos lotes | **10 minutos** |
-| Situação do fluxo de tradução | Sem falhas reportadas desde a adoção de lotes de 20 posições |
+**Atualização: 09/12/2026**
 
-O total de **13.280 posições** corresponde a **664 lotes × 20 posições**. Conforme o estado atual do projeto, esses 664 lotes já foram traduzidos e revisados. A quantidade de entradas efetivamente alteradas no arquivo final pode variar devido a registros vazios, conteúdos excluídos da tradução e itens que devem permanecer iguais ao original.
+| Indicador | Resultado | Observação |
+|---|---:|---|
+| Meta preliminar da sequência | **1.001 lotes** | 20.018 registros elegíveis ÷ 20 posições, arredondado para cima |
+| Lote mais recente alcançado | **664** | Lote traduzido e revisado |
+| Progresso da sequência | **66,3%** | 664/1.001 lotes |
+| Lotes restantes (estimativa) | **337** | 1.001 − 664 |
+| Percentual restante | **33,7%** | Sobre a meta preliminar |
+| Percentual de revisão | **66,3%** | 664/1.001 lotes revisados |
 
-A base original contém 23.947 registros. Há entradas vazias, créditos e outros conteúdos que exigem tratamento específico. A quantidade efetivamente traduzível e o percentual final de conclusão serão consolidados conforme as regras de filtragem, revisão e aprovação forem aplicadas.
+**Tradução:** `████████████████████░░░░░░░░░░` **66,3%** — 664 de 1.001 lotes
+
+**Revisão:** `████████████████████░░░░░░░░░░` **66,3%** — 664 de 1.001 lotes revisados
+
+O projeto já concluiu a tradução e a revisão de **664 lotes**, totalizando **13.280 posições** (664 × 20). A estimativa atual considera **20.018 registros elegíveis** identificados na auditoria operacional, distribuídos em lotes de 20 posições, resultando em uma sequência preliminar de **1.001 lotes**.
+
+> **Observação:** a meta de 1.001 lotes e os percentuais são uma estimativa operacional, não um total final homologado. A base original possui 23.947 registros, incluindo entradas vazias e créditos. Como a política de exclusões ainda está em revisão, o escopo elegível e a meta poderão ser ajustados após a consolidação dessa análise.
 
 ## Como a tradução é produzida
 
@@ -47,6 +57,7 @@ A extração de referência utiliza os arquivos originais do jogo, incluindo:
 A auditoria realizada no projeto confirmou:
 
 - **23.947 registros** na base principal de localização.
+- **20.018 registros elegíveis** identificados na auditoria operacional usada para estimar a sequência de lotes; esse total permanece sujeito à revisão final das exclusões.
 - Correspondência entre os registros extraídos e seus checkpoints de referência.
 - **30 archives** listados no VFX original e encontrados fisicamente na instalação examinada.
 - Correspondência do SHA-256 do `content.vfx` original do projeto com o índice instalado naquela mesma cópia do jogo.
@@ -108,8 +119,9 @@ O workflow n8n é compartilhado como infraestrutura de execução, mas os result
 - [x] Adaptar o processo de compilação para o formato observado no Metro 2033 Redux.
 - [x] Gerar um pacote parcial de teste e validar sua estrutura.
 - [x] Confirmar que o jogo inicia com o índice e o archive de teste.
-- [ ] Continuar a tradução dos lotes restantes.
-- [ ] Revisar e consolidar os checkpoints aprovados.
+- [x] Traduzir e revisar os primeiros **664 lotes** (13.280 posições).
+- [ ] Continuar a tradução e a revisão dos lotes restantes da sequência preliminar (estimativa atual: 337 lotes).
+- [ ] Consolidar os checkpoints aprovados e recalcular a meta após a revisão das exclusões.
 - [ ] Realizar testes linguísticos e funcionais ao longo da campanha.
 - [ ] Corrigir traduções, caracteres, truncamentos e inconsistências encontrados.
 - [ ] Produzir e validar um pacote PT-BR completo.
@@ -138,5 +150,5 @@ O repositório documenta o processo de localização e as ferramentas/artefatos 
 
 **Projeto:** Metro 2033 Redux — PT-BR  
 **Responsável:** TI0CL  
-**Progresso registrado:** 664 lotes traduzidos e revisados, com 20 posições por lote  
+**Progresso registrado:** 664 de 1.001 lotes estimados — 66,3% traduzidos e revisados  
 **Última atualização deste README:** 9 de dezembro de 2026
