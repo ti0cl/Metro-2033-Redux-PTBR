@@ -22,7 +22,7 @@ O objetivo é produzir uma tradução consistente, preservar a estrutura origina
 
 | Indicador | Resultado | Observação |
 |---|---:|---|
-| Meta preliminar da sequência | **1.001 lotes** | 20.018 registros elegíveis ÷ 20 posições, arredondado para cima |
+| Meta preliminar da sequência | **1.197 lotes** | 23.947 registros elegíveis ÷ 20 posições, arredondado para cima |
 | Lote mais recente alcançado | **664** | Lote traduzido e revisado |
 | Progresso da sequência | **66,3%** | 664/1.197 lotes |
 | Lotes restantes (estimativa) | **533** | 1.197 − 664 |
