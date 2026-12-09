@@ -1,5 +1,6 @@
 <div align="center">
-  # 🇧🇷 Metro 2033 Redux — Tradução PT-BR
+
+# 🇧🇷 Metro 2033 Redux — Tradução PT-BR
 
 **Projeto independente, sem fins lucrativos, de tradução para português brasileiro.**
 
