@@ -1,8 +1,6 @@
 <div align="center">
   # 🇧🇷 Metro 2033 Redux — Tradução PT-BR
 
-![Metro-2033-Redux-PTBR](assets/metro-2033-redux_traducaoptbr.jpg)
-
 **Projeto independente, sem fins lucrativos, de tradução para português brasileiro.**
 
 ![Status](https://img.shields.io/badge/status-em%20desenvolvimento-yellow)
@@ -10,6 +8,8 @@
 ![Jogo](https://img.shields.io/badge/jogo-Metro%202033%20Redux-1686c0)
 
 </div>
+
+![Metro-2033-Redux-PTBR](assets/metro-2033-redux_traducaoptbr.jpg)
 
 O objetivo é produzir uma tradução consistente, preservar a estrutura original dos arquivos de localização e disponibilizar um pacote adicional de instalação que possa ser validado no jogo sem modificar os arquivos originais de forma irreversível.
 
