@@ -31,7 +31,7 @@ O objetivo é produzir uma tradução consistente, preservar a estrutura origina
 
 **Tradução:** `███████████████████░░░░░░░░░░░` **66,75%** — 799 de 1.197 lotes
 
-**Revisão:** `███████████████████░░░░░░░░░░░` **66,3%** — 799 de 1.197 lotes revisados
+**Revisão:** `███████████████████░░░░░░░░░░░` **66,75%** — 799 de 1.197 lotes revisados
 
 > **Observação:** a meta de 1.197 lotes e os percentuais são uma estimativa operacional, não um total final homologado. A base original possui 23.947 registros, incluindo entradas vazias e créditos. Como a política de exclusões ainda está em revisão, o escopo elegível e a meta poderão ser ajustados após a consolidação dessa análise.
 
