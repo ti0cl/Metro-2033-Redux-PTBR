@@ -18,24 +18,22 @@ O objetivo é produzir uma tradução consistente, preservar a estrutura origina
 
 ## 📊 Andamento da produção
 
-**Atualização: 09/12/2026**
+**Atualização: 10/12/2026**
 
 | Indicador | Resultado | Observação |
 |---|---:|---|
 | Meta preliminar da sequência | **1.197 lotes** | 23.947 registros elegíveis ÷ 20 posições, arredondado para cima |
-| Lote mais recente alcançado | **664** | Lote traduzido e revisado |
-| Progresso da sequência | **66,3%** | 664/1.197 lotes |
-| Lotes restantes (estimativa) | **533** | 1.197 − 664 |
-| Percentual restante | **33,7%** | Sobre a meta preliminar |
-| Percentual de revisão | **66,3%** | 664/1.197 lotes revisados |
+| Lote mais recente alcançado | **799** | Lote traduzido e revisado |
+| Progresso da sequência | **66,75%** | 799/1.197 lotes |
+| Lotes restantes (estimativa) | **799** | 1.197 − 398 |
+| Percentual restante | **33,25%** | Sobre a meta preliminar |
+| Percentual de revisão | **66,75%** | 799/1.197 lotes revisados |
 
-**Tradução:** `███████████████████░░░░░░░░░░░` **66,3%** — 664 de 1.197 lotes
+**Tradução:** `███████████████████░░░░░░░░░░░` **66,75%** — 799 de 1.197 lotes
 
-**Revisão:** `███████████████████░░░░░░░░░░░` **66,3%** — 664 de 1.197 lotes revisados
+**Revisão:** `███████████████████░░░░░░░░░░░` **66,3%** — 799 de 1.197 lotes revisados
 
-O projeto já concluiu a tradução e a revisão de **664 lotes**, totalizando **13.280 posições** (664 × 20). A estimativa atual considera **20.018 registros elegíveis** identificados na auditoria operacional, distribuídos em lotes de 20 posições, resultando em uma sequência preliminar de **1.197 lotes**.
-
-> **Observação:** a meta de 1.001 lotes e os percentuais são uma estimativa operacional, não um total final homologado. A base original possui 23.947 registros, incluindo entradas vazias e créditos. Como a política de exclusões ainda está em revisão, o escopo elegível e a meta poderão ser ajustados após a consolidação dessa análise.
+> **Observação:** a meta de 1.197 lotes e os percentuais são uma estimativa operacional, não um total final homologado. A base original possui 23.947 registros, incluindo entradas vazias e créditos. Como a política de exclusões ainda está em revisão, o escopo elegível e a meta poderão ser ajustados após a consolidação dessa análise.
 
 ## Como a tradução é produzida
 
@@ -46,9 +44,6 @@ O processo utiliza um fluxo de automação no **n8n**, executado em ambiente Doc
 - Cada lote contém atualmente **20 posições**.
 - O agendamento atual gera um lote a cada **10 minutos**.
 - Os resultados são armazenados em checkpoints JSON e depois auditados antes de serem usados na compilação.
-- A identidade dos registros deve ser preservada por posição/ordem e identificador, pois a base possui IDs repetidos.
-
-A redução de 30 para 20 posições por lote foi adotada após ocorrências em que a IA devolvia respostas incompletas. Desde essa mudança, não foram reportadas novas falhas no fluxo.
 
 ## Base de localização e integridade
 
@@ -153,6 +148,5 @@ O repositório documenta o processo de localização e as ferramentas/artefatos 
 ---
 
 **Projeto:** Metro 2033 Redux — PT-BR  
-**Responsável:** TI0CL  
-**Progresso registrado:** 664 de 1.197 lotes estimados — 66,3% traduzidos e revisados  
-**Última atualização deste README:** 9 de dezembro de 2026
+**Responsável:** TI0CL   
+**Última atualização deste README:** 10 de dezembro de 2026
