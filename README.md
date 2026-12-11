@@ -19,7 +19,9 @@ O objetivo é produzir uma tradução consistente, preservar a estrutura origina
 ## 📊 Andamento da produção
 
 **Data de início:** 04/12/2026.
-**Data de finalização:** ??/12/2026
+
+**Data de finalização:** ??/12/2026.
+
 **Última atualização:** 11/12/2026.
 
 | Indicador | Resultado | Observação |
