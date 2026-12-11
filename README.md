@@ -38,6 +38,14 @@ O objetivo é produzir uma tradução consistente, preservar a estrutura origina
 
 > **Observação:** a meta de 1.197 lotes e os percentuais são uma estimativa operacional, não um total final homologado. A base original possui 23.947 registros, incluindo entradas vazias e créditos. Como a política de exclusões ainda está em revisão, o escopo elegível e a meta poderão ser ajustados após a consolidação dessa análise.
 
+### Primeira captura do menu principal traduzido
+
+A captura abaixo registra o menu principal do jogo em execução, com os principais comandos visíveis em português brasileiro.
+
+![Menu principal de Metro: 2033 Redux PT-BR](assets/metro-2033-redux-mennu-principal.jpg)
+
+Mais imagens na seção [Assets](https://github.com/ti0cl/Metro-2033-Redux-PTBR/tree/main/assets).
+
 ## Como a tradução é produzida
 
 O processo utiliza um fluxo de automação no **n8n**, executado em ambiente Docker, com tradução assistida por IA.
