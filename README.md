@@ -27,14 +27,14 @@ O objetivo é produzir uma tradução consistente, preservar a estrutura origina
 | Indicador | Resultado | Observação |
 |---|---:|---|
 | Meta preliminar da sequência | **1.197 lotes** | 23.947 registros elegíveis ÷ 20 posições, arredondado para cima |
-| Progresso da sequência | **80,86%** | 968/1.197 lotes |
-| Lotes restantes (estimativa) | **398** | 1.197 − 968 |
-| Percentual restante | **19,14%** | Sobre a meta preliminar |
-| Percentual de revisão | **80,86%** | 968/1.197 lotes revisados |
+| Progresso da sequência | **91,79%** | 1.098/1.197 lotes |
+| Lotes restantes (estimativa) | **99** | 1.197 − 1.098 |
+| Percentual para traduzir | **8,21%** | Sobre a meta preliminar |
+| Percentual de revisão | **91,79%** | 1.098/1.197 lotes revisados |
 
-**Tradução:** `████████████████░░░░` **80,86%** — 968 de 1.197 lotes
+**Tradução:** `████████████████░░░░` **91,79%** — 1.098 de 1.197 lotes
 
-**Revisão:** `████████████████░░░░` **80,86%** — 968 de 1.197 lotes revisados
+**Revisão:** `████████████████░░░░` **91,79%** — 1.098 de 1.197 lotes revisados
 
 > **Observação:** a meta de 1.197 lotes e os percentuais são uma estimativa operacional, não um total final homologado. A base original possui 23.947 registros, incluindo entradas vazias e créditos. Como a política de exclusões ainda está em revisão, o escopo elegível e a meta poderão ser ajustados após a consolidação dessa análise.
 
@@ -129,8 +129,8 @@ O workflow n8n é compartilhado como infraestrutura de execução, mas os result
 - [x] Adaptar o processo de compilação para o formato observado no Metro 2033 Redux.
 - [x] Gerar um pacote parcial de teste e validar sua estrutura.
 - [x] Confirmar que o jogo inicia com o índice e o archive de teste.
-- [x] Traduzir e revisar os primeiros **664 lotes** (13.280 posições).
-- [ ] Continuar a tradução e a revisão dos lotes restantes da sequência preliminar (estimativa atual: 337 lotes).
+- [x] Traduzir e revisar os primeiros **1098 lotes** (21.960 posições).
+- [x] Continuar a tradução e a revisão dos lotes restantes da sequência preliminar (estimativa atual: 99 lotes).
 - [ ] Consolidar os checkpoints aprovados e recalcular a meta após a revisão das exclusões.
 - [ ] Realizar testes linguísticos e funcionais ao longo da campanha.
 - [ ] Corrigir traduções, caracteres, truncamentos e inconsistências encontrados.
@@ -160,4 +160,4 @@ O repositório documenta o processo de localização e as ferramentas/artefatos 
 
 **Projeto:** Metro 2033 Redux — PT-BR  
 **Responsável:** TI0CL   
-**Última atualização deste README:** 11 de dezembro de 2026
+**Última atualização deste README:** 12 de dezembro de 2026
