@@ -29,8 +29,8 @@ O objetivo é produzir uma tradução consistente, preservar a estrutura origina
 | Meta preliminar da sequência | **1.197 lotes** | 23.947 registros elegíveis ÷ 20 posições, arredondado para cima |
 | Progresso da sequência | **91,79%** | 1.098/1.197 lotes |
 | Lotes restantes (estimativa) | **99** | 1.197 − 1.098 |
-| Percentual para traduzir | **8,21%** | Sobre a meta preliminar |
-| Percentual de revisão | **91,79%** | 1.098/1.197 lotes revisados |
+| Traduzir restante | **8,21%** | Sobre a meta preliminar |
+| Revisão restante | **8,21%** | 1.098/1.197 lotes revisados |
 
 **Tradução:** `████████████████░░░░` **91,79%** — 1.098 de 1.197 lotes
 
