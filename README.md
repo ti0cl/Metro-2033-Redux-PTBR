@@ -149,8 +149,11 @@ O objetivo deste repositório é disponibilizar a tradução PT-BR e documentar 
 
 ---
 
-**Projeto:** Metro 2033 Redux — PT-BR  
-**Responsável:** TI0CL  
-**Tradução e revisão:** concluídas — 1.198 lotes aprovados  
-**Testes in-game:** em andamento — Capítulo 3, nível 9 (Dry / Seca)  
-**Última atualização deste README:** 13 de dezembro de 2026
+<div align="center">
+
+**Projeto:** Metro: 2033 Redux  
+**Responsável:** TI0CL
+
+**Acompanhe este repositório para futuras atualizações do projeto.**
+
+</div>
