@@ -36,7 +36,7 @@ O objetivo é produzir uma tradução consistente, preservar a estrutura origina
 
 **Revisão:** `████████████████████` **100%** — 1.098 de 1.198 lotes revisados
 
-**Teste in-Game:** `░░░░░░░░░░░░░░░░░░░░` **00%** — Capítulos/Níveis
+**Teste in-Game:** `█░░░░░░░░░░░░░░░░░░░` **2,10%** — Capítulos/Níveis
 
 > **Observação:** a meta de 1.198 lotes e os percentuais são uma estimativa operacional, não um total final homologado. A base original possui 23.947 registros, incluindo entradas vazias e créditos. Como a política de exclusões ainda está em revisão, o escopo elegível e a meta poderão ser ajustados após a consolidação dessa análise.
 
