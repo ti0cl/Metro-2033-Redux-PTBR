@@ -4,7 +4,7 @@
 
 **Projeto independente, sem fins lucrativos, de tradução para português brasileiro.**
 
-![Status](https://img.shields.io/badge/status-em%20desenvolvimento-yellow)
+![Status](https://img.shields.io/badge/status-testes%20in--game%20em%20andamento-blue)
 ![Idioma](https://img.shields.io/badge/idioma-Portugu%C3%AAs%20Brasileiro-28a745)
 ![Jogo](https://img.shields.io/badge/jogo-Metro%202033%20Redux-1686c0)
 
@@ -12,158 +12,145 @@
 
 ![Metro-2033-Redux-PTBR](assets/metro-2033-redux_traducaoptbr.jpg)
 
-O objetivo é produzir uma tradução consistente, preservar a estrutura original dos arquivos de localização e disponibilizar um pacote adicional de instalação que possa ser validado no jogo sem modificar os arquivos originais de forma irreversível.
+O projeto tem como objetivo oferecer **Metro 2033 Redux em português brasileiro**, com tradução revisada e validação progressiva dentro do jogo.
 
-> **Status:** em desenvolvimento. A tradução está sendo produzida em lotes, com auditoria dos checkpoints e testes progressivos no jogo.
+A produção da tradução e a revisão dos lotes foram concluídas. Neste momento, o trabalho está concentrado nos **testes in-game**, percorrendo a campanha para conferir textos, diálogos, menus e demais elementos apresentados ao jogador.
 
 ## 📊 Andamento da produção
 
 **Data de início:** 04/12/2026.
 
-**Data de finalização:** ??/12/2026.
+**Conclusão da tradução e revisão:** 13/12/2026.
 
-**Última atualização:** 11/12/2026.
+**Última atualização:** 13/12/2026.
 
-| Indicador | Resultado | Observação |
+| Indicador | Resultado | Situação |
 |---|---:|---|
-| Meta preliminar da sequência | **1.198 lotes** | 23.947 registros elegíveis |
-| Progresso da sequência | **100%** | 1.098/1.198 lotes |
-| Lotes restantes (estimativa) | **0** | 1.198 − 1.098 |
-| Traduzir restante | **0%** | Sobre a meta preliminar |
-| Revisão restante | **0%** | 1.098/1.198 lotes revisados |
+| Lotes produzidos | **1.198 / 1.198** | Concluído |
+| Lotes traduzidos | **1.198 / 1.198** | 100% |
+| Lotes revisados e aprovados | **1.198 / 1.198** | 100% |
+| Registros cobertos pelos checkpoints | **23.947** | 100% |
+| Registros aplicados ao arquivo de localização | **20.018** | Preparado para teste |
+| Registros com texto efetivamente alterado | **17.815** | — |
 
-**Tradução:** `████████████████████` **100%** — 1.098 de 1.198 lotes
+**Tradução:** `████████████████████` **100%**
 
-**Revisão:** `████████████████████` **100%** — 1.098 de 1.198 lotes revisados
+**Revisão:** `████████████████████` **100%**
 
-**Teste in-Game:** `█░░░░░░░░░░░░░░░░░░░` **2,10%** — Capítulos/Níveis
+**Teste in-game:** `██████░░░░░░░░░░░░░░` **29,63% concluído** — 8 de 27 níveis finalizados.
 
-> **Observação:** a meta de 1.198 lotes e os percentuais são uma estimativa operacional, não um total final homologado. A base original possui 23.947 registros, incluindo entradas vazias e créditos. Como a política de exclusões ainda está em revisão, o escopo elegível e a meta poderão ser ajustados após a consolidação dessa análise.
+A tradução e a revisão dos 1.198 lotes estão concluídas. Os testes dentro do jogo continuam em andamento e serão registrados conforme cada nível for percorrido e conferido.
 
-### Testes In-Game
+## 🎮 Testes In-Game
 
-Capítulo	Níveis
+### Estrutura da campanha
 
-### Primeira captura do menu principal traduzido
+A estrutura de **Metro 2033 Redux** utilizada neste acompanhamento possui **27 níveis**, distribuídos em **1 prólogo e 7 capítulos**. Portanto, a contagem de 38 níveis não corresponde à lista de níveis da versão Redux usada como referência para este teste.
 
-A captura abaixo registra o menu principal do jogo em execução, com os principais comandos visíveis em português brasileiro.
+Alguns guias da versão original dividem trechos que, no Redux, foram reunidos em níveis mais longos. Para evitar contagem duplicada, o acompanhamento abaixo segue a lista de níveis da versão Redux.
+
+**Referências da lista:** [Guia PT-BR da comunidade Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=964276939) · [Lista de níveis do Metro 2033 Redux no Speedrun.com](https://www.speedrun.com/metro2033redux/levels).
+
+### Progresso atual dos testes
+
+| Indicador | Resultado |
+|---|---:|
+| Total de níveis da campanha | **27** |
+| Níveis concluídos e testados | **8** |
+| Nível atual | **9 — Dry (Seca)** |
+| Níveis pendentes | **18** |
+| Testes concluídos | **29,63%** |
+| Ponto atual da campanha | **33,33%** (9 de 27 níveis alcançados) |
+
+O percentual de **29,63%** considera apenas os oito níveis já concluídos. O índice de **33,33%** indica que o nono nível foi alcançado e está em andamento; ele ainda não é contabilizado como teste concluído.
+
+### Lista de episódios, capítulos e níveis
+
+| Nº | Episódio / capítulo | Nível (nome de referência Redux) | Situação |
+|---:|---|---|---|
+| 1 | Prólogo | Prologue / Tower | ✅ Concluído |
+| 2 | Prólogo | Hunter | ✅ Concluído |
+| 3 | Capítulo 1 — Let the Journey Begin | Exhibition | ✅ Concluído |
+| 4 | Capítulo 1 — Let the Journey Begin | Chase | ✅ Concluído |
+| 5 | Capítulo 2 — Bourbon | Riga | ✅ Concluído |
+| 6 | Capítulo 2 — Bourbon | Lost Tunnel | ✅ Concluído |
+| 7 | Capítulo 2 — Bourbon | Market | ✅ Concluído |
+| 8 | Capítulo 2 — Bourbon | Dead City | ✅ Concluído |
+| 9 | Capítulo 3 — Khan | Dry (Seca) | 🟡 Em andamento |
+| 10 | Capítulo 3 — Khan | Ghosts | ⬜ Pendente |
+| 11 | Capítulo 3 — Khan | Cursed | ⬜ Pendente |
+| 12 | Capítulo 3 — Khan | Armory | ⬜ Pendente |
+| 13 | Capítulo 4 — War | Front Line | ⬜ Pendente |
+| 14 | Capítulo 4 — War | Trolley Combat | ⬜ Pendente |
+| 15 | Capítulo 4 — War | Depot | ⬜ Pendente |
+| 16 | Capítulo 4 — War | Defense | ⬜ Pendente |
+| 17 | Capítulo 4 — War | Outpost | ⬜ Pendente |
+| 18 | Capítulo 4 — War | Black Station | ⬜ Pendente |
+| 19 | Capítulo 5 — Hope | Polis | ⬜ Pendente |
+| 20 | Capítulo 5 — Hope | Alley | ⬜ Pendente |
+| 21 | Capítulo 5 — Hope | Depository | ⬜ Pendente |
+| 22 | Capítulo 5 — Hope | Archives | ⬜ Pendente |
+| 23 | Capítulo 5 — Hope | Church | ⬜ Pendente |
+| 24 | Capítulo 6 — D6 | Dark Star | ⬜ Pendente |
+| 25 | Capítulo 6 — D6 | Cave | ⬜ Pendente |
+| 26 | Capítulo 6 — D6 | D6 | ⬜ Pendente |
+| 27 | Capítulo 7 — Tower | Tower | ⬜ Pendente |
+
+**Legenda:** ✅ Concluído · 🟡 Em andamento · ⬜ Pendente.
+
+Os oito níveis anteriores a **Dry (Seca)** estão marcados como concluídos, considerando o avanço sequencial informado na campanha. O nível atual será marcado como concluído após a finalização e conferência do teste.
+
+### Capturas do jogo
+
+A primeira captura registra o menu principal com a tradução PT-BR aplicada.
 
 ![Menu principal de Metro: 2033 Redux PT-BR](assets/metro-2033-redux-mennu-principal.jpg)
 
-Mais imagens na seção [Assets](https://github.com/ti0cl/Metro-2033-Redux-PTBR/tree/main/assets).
+Mais imagens do projeto estão disponíveis na pasta [Assets](https://github.com/ti0cl/Metro-2033-Redux-PTBR/tree/main/assets).
 
-## Como a tradução é produzida
+## ✅ Etapas do projeto
 
-O processo utiliza um fluxo de automação no **n8n**, executado em ambiente Docker, com tradução assistida por IA.
+- [x] Preparar a base de localização para a tradução.
+- [x] Traduzir os **1.198 lotes** da produção.
+- [x] Revisar e aprovar os **1.198 lotes**.
+- [x] Cobrir os **23.947 registros** da base nos checkpoints aprovados.
+- [x] Gerar o pacote candidato para testes in-game.
+- [x] Confirmar a inicialização do jogo com a versão preliminar do pacote.
+- [ ] Concluir os testes dos 27 níveis da campanha.
+- [ ] Corrigir eventuais problemas encontrados durante os testes.
+- [ ] Repetir os testes após as correções.
+- [ ] Homologar e disponibilizar a versão final da tradução.
+- [ ] Investigar a inclusão do português brasileiro como idioma independente no carrossel, sem substituir os idiomas oficiais.
 
-- O workflow já utilizado em outro projeto Metro foi reaproveitado para evitar duplicação desnecessária da infraestrutura.
-- Os lotes deste repositório pertencem exclusivamente ao **Metro 2033 Redux**. O reaproveitamento do workflow não significa reutilização dos textos do Metro: Last Light Redux.
-- Cada lote contém atualmente **20 posições**.
-- O agendamento atual gera um lote a cada **10 minutos**.
-- Os resultados são armazenados em checkpoints JSON e depois auditados antes de serem usados na compilação.
+## 📦 Instalação
 
-## Base de localização e integridade
+**A tradução ainda está em fase de testes in-game. Não há uma versão final homologada para distribuição.**
 
-A extração de referência utiliza os arquivos originais do jogo, incluindo:
+O pacote candidato atual utiliza o espaço de localização do idioma inglês. Por isso, durante os testes, a tradução é exibida ao selecionar **English** no carrossel de idiomas.
 
-- `stable_us.lng`: fonte textual em inglês usada como base para a tradução.
-- `content.vfx`: índice mestre dos arquivos VFS.
-- `content00.vfs0` e demais archives: arquivos de dados referenciados pelo índice.
+> **Importante:** a versão de teste ainda não adiciona uma opção independente chamada **PT-BRASIL** ao carrossel. A inclusão de um idioma brasileiro adicional é um objetivo separado do projeto e será investigada posteriormente.
 
-A auditoria realizada no projeto confirmou:
+Antes de testar qualquer pacote:
 
-- **23.947 registros** na base principal de localização.
-- **20.018 registros elegíveis** identificados na auditoria operacional usada para estimar a sequência de lotes; esse total permanece sujeito à revisão final das exclusões.
-- Correspondência entre os registros extraídos e seus checkpoints de referência.
-- **30 archives** listados no VFX original e encontrados fisicamente na instalação examinada.
-- Correspondência do SHA-256 do `content.vfx` original do projeto com o índice instalado naquela mesma cópia do jogo.
-- Preservação das entradas de índice não relacionadas à localização durante a geração do pacote de teste.
+1. Faça uma cópia de segurança dos arquivos originais do jogo.
+2. Utilize somente os arquivos identificados para esta versão de teste.
+3. Não distribua o pacote candidato como se fosse a versão final.
+4. Para restaurar o jogo, recoloque os arquivos originais preservados no backup.
 
-### Créditos, entradas vazias e conteúdo protegido
+As instruções definitivas de instalação serão publicadas junto com a versão homologada.
 
-Entradas sem texto e créditos não são tratadas como texto comum para tradução. A lista de créditos identificada contém 2.349 registros, mas a política de exclusão ainda está marcada como levantamento inicial com revisão pendente. Essa classificação deve ser validada antes de ser considerada definitiva.
+## ⚠️ Aviso
 
-Tags, marcadores de interface, variáveis, códigos e quebras de linha também precisam ser preservados. A revisão deve verificar esses elementos antes de aprovar uma tradução.
+Este é um projeto independente, feito por fãs, sem vínculo oficial, patrocínio ou aprovação da **4A Games** ou da **Deep Silver**.
 
-## Compilação e integração no jogo
+Metro 2033 Redux e todos os seus elementos são propriedade de seus respectivos titulares.
 
-O pacote de teste atual utiliza:
-
-- `content99.vfs0`: novo archive com o arquivo de localização compilado.
-- `content.vfx`: índice atualizado para registrar o novo archive e redirecionar a entrada `content/localization/stable_us.lng`.
-
-A estrutura do VFS0 foi confrontada com os 30 archives originais do Metro 2033 Redux. Os arquivos originais examinados apresentam:
-
-- Cabeçalho global de 8 bytes: primeiro campo `uint32 = 0`, segundo campo com o tamanho da região de dados.
-- Blocos de dados com cabeçalhos próprios.
-- Rodapé de 24 bytes: campos `3` e `16`, seguidos pelo GUID de 16 bytes.
-
-O GUID observado nos archives originais examinados foi:
-
-`8afad1b03b9bb8469ac0e22f8bbf2b30`
-
-A compilação de teste passou pelas verificações estruturais e por uma extração independente do conteúdo gerado.
-
-### Situação do teste in-game
-
-**Teste preliminar de inicialização aprovado:** ao instalar `content.vfx` e `content99.vfs0` na pasta do Metro 2033 Redux, o jogo iniciou normalmente.
-
-A validação visual e linguística da tradução ainda está pendente. O teste atual substitui o conteúdo de `stable_us.lng`; portanto, a tradução de teste é acessada selecionando **English** no carrossel de idiomas.
-
-> **Importante:** este procedimento ainda não adiciona uma opção independente chamada `PT-BRASIL` ao carrossel de idiomas. A criação de um idioma adicional é uma etapa posterior e separada.
-
-A validação dentro do jogo será feita progressivamente, avançando pelas fases da campanha. Ainda não há um save completo que permita acessar imediatamente todas as fases e todas as situações de diálogo.
-
-## Organização e rastreabilidade dos checkpoints
-
-Os checkpoints JSON são a fonte de rastreabilidade dos lotes gerados. Cada lote precisa ser conferido quanto a:
-
-- Número e identidade do lote.
-- Posição/ordem de cada registro.
-- ID e texto original.
-- Presença da tradução.
-- Integridade de tags, marcadores e variáveis.
-- Status de aprovação.
-
-O workflow n8n é compartilhado como infraestrutura de execução, mas os resultados destinados a este projeto são mantidos em uma pasta de checkpoints própria do **M2033R**. Os checkpoints históricos do projeto **Metro: Last Light Redux (MLLR)** permanecem preservados separadamente e não são a fonte textual desta tradução.
-
-## Etapas do projeto
-
-- [x] Extrair e auditar a base original de localização.
-- [x] Conferir a correspondência do VFX original com a instalação examinada.
-- [x] Investigar a estrutura dos archives VFS0 originais.
-- [x] Adaptar o processo de compilação para o formato observado no Metro 2033 Redux.
-- [x] Gerar um pacote parcial de teste e validar sua estrutura.
-- [x] Confirmar que o jogo inicia com o índice e o archive de teste.
-- [x] Traduzir e revisar os primeiros **1098 lotes** (21.960 posições).
-- [x] Continuar a tradução e a revisão dos lotes restantes da sequência preliminar (estimativa atual: 0 lotes).
-- [ ] Consolidar os checkpoints aprovados e recalcular a meta após a revisão das exclusões.
-- [ ] Realizar testes linguísticos e funcionais ao longo da campanha.
-- [ ] Corrigir traduções, caracteres, truncamentos e inconsistências encontrados.
-- [ ] Produzir e validar um pacote PT-BR completo.
-- [ ] Investigar e implementar PT-BR como idioma adicional no carrossel, sem substituir os idiomas oficiais.
-
-## Instalação
-
-**Ainda não existe neste repositório uma versão final homologada para instalação.**
-
-Os arquivos produzidos durante o desenvolvimento são pacotes de teste. Antes de qualquer teste:
-
-1. Faça backup do `content.vfx` original.
-2. Preserve os archives originais do jogo.
-3. Utilize somente os arquivos gerados e identificados para a mesma versão/build do projeto.
-4. Restaure o índice original e remova o archive de teste para voltar ao estado original.
-
-Não considere os pacotes parciais como uma tradução completa.
-
-## Aviso
-
-Este é um projeto independente, feito por fãs, sem vínculo oficial, patrocínio ou aprovação da **4A Games** ou da **Deep Silver**. Metro 2033 Redux e seus elementos são propriedade de seus respectivos titulares.
-
-O repositório documenta o processo de localização e as ferramentas/artefatos de desenvolvimento. A distribuição de arquivos proprietários do jogo não é o objetivo do projeto.
+O objetivo deste repositório é disponibilizar a tradução PT-BR e documentar seu progresso. A distribuição de arquivos proprietários do jogo não é o objetivo do projeto.
 
 ---
 
 **Projeto:** Metro 2033 Redux — PT-BR  
-**Responsável:** TI0CL   
-**Última atualização deste README:** 12 de dezembro de 2026
+**Responsável:** TI0CL  
+**Tradução e revisão:** concluídas — 1.198 lotes aprovados  
+**Testes in-game:** em andamento — Capítulo 3, nível 9 (Dry / Seca)  
+**Última atualização deste README:** 13 de dezembro de 2026
