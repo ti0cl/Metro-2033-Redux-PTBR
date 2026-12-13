@@ -42,14 +42,14 @@ O objetivo é produzir uma tradução consistente, preservar a estrutura origina
 
 ### Testes In-Game
 
-| **Capítulo** | **Níveis** |
-| Prólogo | Torre ; Caçador (8 dias antes) |
-| Capítulo 1: Que a jornada comece | Exposição ; Chase |
-| Capítulo 2: Bourbon | Riga ; Túnel Perdido ; Mercado ; Cidade Morta |
-| Capítulo 3: Khan | Seco ; Fantasmas ; Amaldiçoado ; Arsenal |
-| Capítulo 4: Guerra | Linha de Frente ; Trolley Combat ; Depósito ; Defesa ; Posto avançado ; Estação Preta |
-| Capítulo 5: Esperança | Polis ; Beco ; Depósito ; Arquivos ; Igreja (A caminho de Esparta) |
-| Capítulo 6: D6 | Estrela Negra ; Caverna (Masmorra) ; D6 |
+| Capítulo | Níveis |
+| Prólogo | Torre , Caçador (8 dias antes) |
+| Capítulo 1: Que a jornada comece | Exposição , Chase |
+| Capítulo 2: Bourbon | Riga , Túnel Perdido , Mercado , Cidade Morta |
+| Capítulo 3: Khan | Seco , Fantasmas , Amaldiçoado , Arsenal |
+| Capítulo 4: Guerra | Linha de Frente , Trolley Combat , Depósito , Defesa , Posto avançado , Estação Preta |
+| Capítulo 5: Esperança | Polis , Beco , Depósito , Arquivos , Igreja (A caminho de Esparta) |
+| Capítulo 6: D6 | Estrela Negra , Caverna (Masmorra) , D6 |
 | Capítulo 7:Torre | Torre |
 
 ### Primeira captura do menu principal traduzido
