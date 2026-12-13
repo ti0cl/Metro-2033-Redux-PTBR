@@ -4,7 +4,7 @@
 
 **Projeto independente, sem fins lucrativos, de tradução para português brasileiro.**
 
-![Status](https://img.shields.io/badge/status-testes%20in--game%20em%20andamento-blue)
+![Status](https://img.shields.io/badge/status-testes%20in--game-yellow)
 ![Idioma](https://img.shields.io/badge/idioma-Portugu%C3%AAs%20Brasileiro-28a745)
 ![Jogo](https://img.shields.io/badge/jogo-Metro%202033%20Redux-1686c0)
 
