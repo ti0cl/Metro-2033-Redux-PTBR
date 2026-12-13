@@ -45,11 +45,11 @@ A tradução e a revisão dos 1.198 lotes estão concluídas. Os testes dentro d
 
 ### Estrutura da campanha
 
-A estrutura de **Metro 2033 Redux** utilizada neste acompanhamento possui **27 níveis**, distribuídos em **1 prólogo e 7 capítulos**. Portanto, a contagem de 38 níveis não corresponde à lista de níveis da versão Redux usada como referência para este teste.
+A seleção de capítulos de **Metro 2033 Redux** contém **27 entradas**, organizadas em **1 prólogo e 7 capítulos**. Essa é a lista de fases selecionáveis da versão Redux usada neste acompanhamento — não 38 níveis.
 
-Alguns guias da versão original dividem trechos que, no Redux, foram reunidos em níveis mais longos. Para evitar contagem duplicada, o acompanhamento abaixo segue a lista de níveis da versão Redux.
+A divergência aparece porque guias antigos do Metro 2033 original podem dividir trechos que, no Redux, são apresentados como uma única entrada. Por exemplo, partes de Lost Tunnel podem aparecer separadas como Lost Tunnels, Bridge e Lost Catacombs; Dead City também pode ser dividida em mais de uma carga. Essas subdivisões não devem ser contadas como fases independentes da seleção de capítulos do Redux.
 
-**Referências da lista:** [Guia PT-BR da comunidade Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=964276939) · [Lista de níveis do Metro 2033 Redux no Speedrun.com](https://www.speedrun.com/metro2033redux/levels).
+**Referências da lista:** [Metro Redux — walkthrough e sequência Redux](https://metroredux.org/metro-2033-redux/walkthrough/) · [Guia PT-BR da comunidade Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=964276939) · [Lista de níveis do Metro 2033 Redux no Speedrun.com](https://www.speedrun.com/metro2033redux/levels).
 
 ### Progresso atual dos testes
 
