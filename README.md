@@ -49,8 +49,6 @@ A seleção de capítulos de **Metro 2033 Redux** contém **27 entradas**, organ
 
 A divergência aparece porque guias antigos do Metro 2033 original podem dividir trechos que, no Redux, são apresentados como uma única entrada. Por exemplo, partes de Lost Tunnel podem aparecer separadas como Lost Tunnels, Bridge e Lost Catacombs; Dead City também pode ser dividida em mais de uma carga. Essas subdivisões não devem ser contadas como fases independentes da seleção de capítulos do Redux.
 
-**Referências da lista:** [Metro Redux — walkthrough e sequência Redux](https://metroredux.org/metro-2033-redux/walkthrough/) · [Guia PT-BR da comunidade Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=964276939) · [Lista de níveis do Metro 2033 Redux no Speedrun.com](https://www.speedrun.com/metro2033redux/levels).
-
 ### Progresso atual dos testes
 
 | Indicador | Resultado |
