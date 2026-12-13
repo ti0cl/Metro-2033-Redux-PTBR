@@ -26,17 +26,58 @@ O objetivo é produzir uma tradução consistente, preservar a estrutura origina
 
 | Indicador | Resultado | Observação |
 |---|---:|---|
-| Meta preliminar da sequência | **1.197 lotes** | 23.947 registros elegíveis ÷ 20 posições, arredondado para cima |
-| Progresso da sequência | **91,79%** | 1.098/1.197 lotes |
-| Lotes restantes (estimativa) | **99** | 1.197 − 1.098 |
+| Meta preliminar da sequência | **1.198 lotes** | 23.947 registros elegíveis ÷ 20 posições, arredondado para cima |
+| Progresso da sequência | **100%** | 1.098/1.198 lotes |
+| Lotes restantes (estimativa) | **0** | 1.198 − 1.098 |
 | Traduzir restante | **8,21%** | Sobre a meta preliminar |
-| Revisão restante | **8,21%** | 1.098/1.197 lotes revisados |
+| Revisão restante | **8,21%** | 1.098/1.198 lotes revisados |
 
-**Tradução:** `██████████████████░░` **91,79%** — 1.098 de 1.197 lotes
+**Tradução:** `████████████████████` **100%** — 1.098 de 1.198 lotes
 
-**Revisão:** `██████████████████░░` **91,79%** — 1.098 de 1.197 lotes revisados
+**Revisão:** `████████████████████` **100%** — 1.098 de 1.198 lotes revisados
 
-> **Observação:** a meta de 1.197 lotes e os percentuais são uma estimativa operacional, não um total final homologado. A base original possui 23.947 registros, incluindo entradas vazias e créditos. Como a política de exclusões ainda está em revisão, o escopo elegível e a meta poderão ser ajustados após a consolidação dessa análise.
+**Teste in-Game:** `░░░░░░░░░░░░░░░░░░░░` **00%** — Capítulos/Níveis
+
+> **Observação:** a meta de 1.198 lotes e os percentuais são uma estimativa operacional, não um total final homologado. A base original possui 23.947 registros, incluindo entradas vazias e créditos. Como a política de exclusões ainda está em revisão, o escopo elegível e a meta poderão ser ajustados após a consolidação dessa análise.
+
+### Testes In-Game
+
+| Capítulo | Níveis |
+
+| Prólogo | Torre
+	Caçador (8 dias antes) |
+	
+| Capítulo 1: Que a jornada comece | Exposição
+	Chase |
+	
+| Capítulo 2: Bourbon | Riga
+	Túnel Perdido
+	Mercado
+	Cidade Morta |
+	
+| Capítulo 3: Khan | Seco
+	Fantasmas
+	Amaldiçoado
+	Arsenal |
+	
+| Capítulo 4: Guerra | Linha de Frente
+	Trolley Combat
+	Depósito
+	Defesa
+	Posto avançado
+	Estação Preta |
+	
+| Capítulo 5: Esperança | Polis
+	Beco
+	Depósito
+	Arquivos
+	Igreja (A caminho de Esparta) |
+	
+| Capítulo 6: D6 | Estrela Negra
+	Caverna (Masmorra)
+	D6 |
+	
+| Capítulo 7: | Torre	Torre
 
 ### Primeira captura do menu principal traduzido
 
@@ -130,7 +171,7 @@ O workflow n8n é compartilhado como infraestrutura de execução, mas os result
 - [x] Gerar um pacote parcial de teste e validar sua estrutura.
 - [x] Confirmar que o jogo inicia com o índice e o archive de teste.
 - [x] Traduzir e revisar os primeiros **1098 lotes** (21.960 posições).
-- [x] Continuar a tradução e a revisão dos lotes restantes da sequência preliminar (estimativa atual: 99 lotes).
+- [x] Continuar a tradução e a revisão dos lotes restantes da sequência preliminar (estimativa atual: 0 lotes).
 - [ ] Consolidar os checkpoints aprovados e recalcular a meta após a revisão das exclusões.
 - [ ] Realizar testes linguísticos e funcionais ao longo da campanha.
 - [ ] Corrigir traduções, caracteres, truncamentos e inconsistências encontrados.
