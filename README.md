@@ -107,6 +107,11 @@ Mais imagens do projeto estão disponíveis na pasta [Assets](https://github.com
 - [x] Homologar e disponibilizar a versão final da tradução.
 - [ ] Para futuro, investigar a inclusão do português brasileiro como idioma independente no carrossel, sem substituir os idiomas oficiais.
 
+## Como instalar
+
+O passo a passo para instalar está no texto do release.
+Veja imagens em [Instalação](https://github.com/ti0cl/Metro-2033-Redux-PTBR/tree/main/instalacao).
+
 ## ⚠️ Aviso
 
 Este é um projeto independente, feito por fã, sem vínculo oficial, patrocínio ou aprovação da **4A Games** ou da **Deep Silver**.
